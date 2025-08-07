@@ -10,7 +10,7 @@ export default class MCPClient {
 
     constructor(){
         this.openai = new OpenAI({
-            apiKey: process.env.OPENAI_API_KEY,
+            apiKey: process.env.OPENAI_API_KEY_CLIENT,
         });
 
         this.client = new Client(
